@@ -1,5 +1,9 @@
 みりんちゃんクイズに関する情報をまとめていくページ。
 
+## ネタ収集
+* ネタ元のPickup
+https://docs.google.com/spreadsheets/d/1Eyu71dOTbm_L3efF-cDXcDHXhcBJO5Z6M5Pz3pv_08E/edit#gid=0
+
 ## 基本コンセプト
 みりんちゃんに関するクイズをみんなで解いて、みりんちゃんに対する理解を深めたり、俺のほうが知ってる！とかワイワイ盛り上がろう。
 
